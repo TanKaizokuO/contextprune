@@ -70,4 +70,4 @@ MCP tools (stdio + HTTP):
 - [ ] Failure modes / trade-offs section
 - [ ] CI (lint, types, tests) and release workflow, with badges
 - [ ] Small labelled commits merged through PRs
-- [ ] Pushed with `/ship`, pinned, registry PR opened
+- [ ] Pushed with `/push-to-gh`, pinned, registry PR opened
