@@ -1,0 +1,15 @@
+{"query":"index a repository incrementally","expected":[{"path":"src/contextprune/indexer.py","symbol":"index_repo"}]}
+{"query":"find changed file hashes","expected":[{"path":"src/contextprune/store.py","symbol":"Store.file_hashes"}]}
+{"query":"search stored embeddings by cosine similarity","expected":[{"path":"src/contextprune/store.py","symbol":"Store.vector_search"}]}
+{"query":"search code with BM25 full text","expected":[{"path":"src/contextprune/store.py","symbol":"Store.bm25"}]}
+{"query":"fuse search rankings using reciprocal rank fusion","expected":[{"path":"src/contextprune/retrieval.py","symbol":"rrf"}]}
+{"query":"hybrid lexical and vector retrieval","expected":[{"path":"src/contextprune/retrieval.py","symbol":"hybrid"}]}
+{"query":"rerank by query term coverage","expected":[{"path":"src/contextprune/retrieval.py","symbol":"LexicalReranker.rerank"}]}
+{"query":"prune search results to token budget","expected":[{"path":"src/contextprune/pruner.py","symbol":"prune"}]}
+{"query":"deterministic offline hashing embeddings","expected":[{"path":"src/contextprune/embeddings.py","symbol":"HashingEmbedder.embed"}]}
+{"query":"load the fastembed embedding model","expected":[{"path":"src/contextprune/embeddings.py","symbol":"FastEmbedEmbedder._load"}]}
+{"query":"extract import statements from source","expected":[{"path":"src/contextprune/chunking/imports.py","symbol":"extract_imports"}]}
+{"query":"resolve relative imports to repository paths","expected":[{"path":"src/contextprune/chunking/imports.py","symbol":"resolve_import"}]}
+{"query":"command line parser for indexing and serving","expected":[{"path":"src/contextprune/cli.py","symbol":"main"}]}
+{"query":"retrieve chunks by symbol name","expected":[{"path":"src/contextprune/store.py","symbol":"Store.by_symbol"}]}
+{"query":"run retrieval benchmark configurations","expected":[{"path":"src/contextprune/benchmark.py","symbol":"run_benchmark"}]}
