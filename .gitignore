@@ -8,3 +8,10 @@ __pycache__/
 .env
 .env.*
 dist/
+
+!.env.example
+.omp/
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
